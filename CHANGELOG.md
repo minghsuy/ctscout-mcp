@@ -12,6 +12,11 @@ version heading so the exact package metadata and notes are reviewed together;
 
 ## [Unreleased]
 
+### Security
+
+- Require `@modelcontextprotocol/server` 2.3.0 (was 2.0.0), which carries the upstream
+  security fixes. The tool names, descriptions and schemas are unchanged.
+
 ### Fixed
 
 - Separate Claude Desktop local stdio setup from hosted Claude Code and Cursor
